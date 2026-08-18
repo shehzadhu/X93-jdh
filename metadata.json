@@ -1,0 +1,7 @@
+{
+  "name": "Shehzad AI",
+  "description": "ChatGPT & Gemini style personal voice assistant and autonomous mobile agent with wake-word voice recognition, 24/7 background mode, terminal tools, and auto-fix capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
